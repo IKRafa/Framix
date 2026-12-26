@@ -1,0 +1,11 @@
+source/target/
+source/ui/node_modules/
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/jniLibs/
+aplikasi/
+*.exe
+*.apk
+*.zip
+FRAMIX-PROMPT-LENGKAP.txt
